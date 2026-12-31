@@ -254,7 +254,3 @@ The core NS-3 simulation (IAGAPC.cc) implements an **Improved Adaptive Genetic A
 5. **Cataclysm Mechanism**: When population diversity drops below a threshold, 95% of the population is regenerated while preserving elite solutions
 
 ---
-
-## License
-
-MIT
